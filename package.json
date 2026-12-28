@@ -8,7 +8,7 @@
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^14.4.3",
     "bootstrap": "^5.3.8",
-    "chart.js": "^4.5.1",
+    "chart.js": "^4.6.4",
     "chartjs-plugin-deferred": "^2.0.0",
     "mapbox-gl": "^3.35.1",
     "react": "^19.2.4",
